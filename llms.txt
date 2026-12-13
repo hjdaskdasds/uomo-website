@@ -1,0 +1,16 @@
+# Uomo
+
+> Uomo is an iOS pose guide for men with pose ideas, camera framing guidance, photo editing and lineup tools.
+
+## Product
+
+- [Uomo](https://hjdaskdasds.github.io/uomo-website/): Pose ideas, framing guidance, photo editing and answers about how Uomo works.
+
+## Legal
+
+- [Privacy Policy](https://hjdaskdasds.github.io/uomo-website/privacy/): How Uomo handles on-device photos, purchase information, website requests and privacy choices.
+- [Terms of Use](https://hjdaskdasds.github.io/uomo-website/terms/): Terms covering use, weekly subscriptions, one-time purchases and consumer rights.
+
+## Contact
+
+- Email: matt1232026@gmail.com
