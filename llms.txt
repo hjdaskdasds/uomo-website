@@ -6,6 +6,10 @@
 
 - [Uomo](https://hjdaskdasds.github.io/uomo-website/): Pose ideas, framing guidance, photo editing and answers about how Uomo works.
 
+## Guides
+
+- [How to Pose for Photos for Men](https://hjdaskdasds.github.io/uomo-website/guides/mens-poses/): Practical ideas for standing, sitting, walking, hand placement, gaze and solo portrait framing.
+
 ## Legal
 
 - [Privacy Policy](https://hjdaskdasds.github.io/uomo-website/privacy/): How Uomo handles on-device photos, purchase information, website requests and privacy choices.
