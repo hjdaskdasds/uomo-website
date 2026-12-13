@@ -12,7 +12,7 @@
 
 ## Legal
 
-- [Privacy Policy](https://hjdaskdasds.github.io/uomo-website/privacy/): How Uomo handles on-device photos, purchase information, website requests and privacy choices.
+- [Privacy Policy](https://hjdaskdasds.github.io/uomo-website/privacy/): How Uomo handles on-device and AI photo analysis, purchase information, website requests and privacy choices.
 - [Terms of Use](https://hjdaskdasds.github.io/uomo-website/terms/): Terms covering use, weekly subscriptions, one-time purchases and consumer rights.
 
 ## Contact
